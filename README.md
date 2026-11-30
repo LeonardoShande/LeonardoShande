@@ -54,7 +54,7 @@ HTML · python · JavaScript
 </table>
 ---
 
-#MORE PROYECTS COMING SOON ...
+
 
 <!--separator -->
 
