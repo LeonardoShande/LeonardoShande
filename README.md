@@ -8,8 +8,10 @@
   Building secure systems and talk of technology through securitytech.
 </p>
 
- Cybersecurity Student | Linux, Networking, and Python | Project development and hands-on labs. 
-Based in Lima , Perú.Interested in understanding how applications work from the ground up, exploring system defense and vulnerability analysis.
+Cybersecurity student Interested in understanding how applications work from the ground up, exploring system defense and vulnerability analysis.
+Based in Lima , Perú.
+
+I am currently working on [SECURITY TECH](https://www.youtube.com/@securitytech) documenting my learning, sharing knowledge, and building a community where we can learn together.
 
 ## Current role & focus
 Network Security - Linux and System Administration - Web Application Security - Linux and System Administration - Python for Security Automation
