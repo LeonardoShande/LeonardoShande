@@ -11,11 +11,22 @@
 Cybersecurity student Interested in understanding how applications work from the ground up, exploring system defense and vulnerability analysis.
 Based in Lima , Perú.
 
-I am currently working on [SECURITY TECH](https://www.youtube.com/@securitytech) documenting my learning, sharing knowledge, and building a community where we can learn together.
+I currently develop my skills through hands-on labs, personal projects, and platforms such as Hack The Box and AWS.
 
+I am currently working on [SECURITY TECH](https://www.youtube.com/@securitytech). documenting my learning, sharing knowledge, and building a community where we can learn together.
+- SecurityTech is a space dedicated to learning and sharing knowledge about technology and cybersecurity. I share my own learning journey through hands-on labs, projects, research, and educational content. The goal is to document the path, share what I’ve learned, and grow alongside a community interested in information security.
 ## Current role & focus
 Network Security - Linux and System Administration - Web Application Security - Linux and System Administration - Python for Security Automation
 
+🖥️ IT Support: Troubleshooting, operating systems and IT infrastructure.
+
+🐧 Linux & Networking: System administration, network fundamentals and command-line tools.
+
+☁️ AWS: Cloud infrastructure, IAM and cloud security fundamentals.
+
+🛡️ Cybersecurity: Hands-on labs, vulnerability analysis and security fundamentals.
+
+🔬 Hack The Box: Developing practical skills through cybersecurity challenges.
 
 <p align="center">
   <img
@@ -27,35 +38,12 @@ Network Security - Linux and System Administration - Web Application Security - 
 
 ## Projects & open source
 
-<table>
-<tr>
-<td width="50%">
-<h3> QubitGuard</h3>
-Quantum Cybersecurity 
 
-Python · Qiskit
+- [Pywarden](https://github.com/LeonardoShande/PyWarden) : PyWarden is an educational project designed to facilitate the understanding of cybersecurity concepts through hands-on experiments.
 
-<a href="https://github.com/LeonardoShande/QubitGuard">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-1677D2?style=for-the-badge&logo=github&logoColor=white">
-</a>
-</td>
+- [Password-checkup](https://github.com/LeonardoShande/password-checkup) : An educational website where you enter a password and, below it, see how secure it is and the various ways it could be compromised online.
 
-<td width="50%">
-<h3> Python-Security-Lab </h3>
-cybersecurity lab
-
-HTML · python · JavaScript
-
-<a href="https://github.com/LeonardoShande/Python-Security-Lab">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-1677D2?style=for-the-badge&logo=github&logoColor=white">
-</a>
-</td>
-</tr>
-
-
-</table>
----
-
+- [QubitGuard](https://github.com/LeonardoShande/QubitGuard) : Web-based educational laboratory on quantum cybersecurity for the IBM Quantum Hackathon / Qiskit Fall Fest 2026 (Lima)
 
 
 <!--separator -->
